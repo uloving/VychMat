@@ -1,0 +1,5 @@
+export type MethodId = 'isolation'|'bisection'|'newton'|'chord'|'fixed'|'inverse'|'cramer'|'gauss'|'thomas'|'jacobi'|'seidel';
+export interface SolverInput { expression:string; derivative:string; phi:string; a:number; b:number; x0:number; fixedEnd:number; tolerance:number; maxIterations:number; subdivisions:number; matrix:number[][]; rhs:number[]; initial:number[]; }
+export interface Step { index:number; title:string; explanation:string; values:Record<string,number|string>; x?:number; fx?:number; a?:number; b?:number; previous?:number; vector?:number[]; matrix?:number[][]; rhs?:number[]; residual?:number; errorBound?:number; }
+export interface SolverResult { method:MethodId; status:'converged'|'completed'|'warning'|'failed'|'maxIterations'; message:string; steps:Step[]; solution?:number|number[]; residual?:number; errorBound?:number; warnings:string[]; }
+export interface MethodInfo { id:MethodId; title:string; shortTitle:string; family:'scalar'|'linear'; summary:string; intuition:string; formal:string; formulas:string[]; conditions:string[]; errors:string[]; questions:{question:string;answer:string}[]; takeaway:string; sourcePages:number[]; }

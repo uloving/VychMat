@@ -1,0 +1,106 @@
+.save-strip,
+.save-strip form,
+.saved-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px 18px;
+  flex-wrap: wrap;
+}
+.save-strip,
+.shelf > .saved-actions {
+  padding: 14px 0;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.save-strip form {
+  align-items: flex-end;
+}
+.save-strip a,
+.shelf a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.shelf-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 390px), 1fr));
+  gap: 18px;
+  align-items: start;
+}
+.shelf section {
+  margin-top: 32px;
+}
+.shelf h2 {
+  margin-bottom: 16px;
+}
+.saved-card {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.saved-card h3,
+.saved-card p {
+  margin: 0;
+}
+.saved-card small,
+.saved-card details {
+  color: var(--muted);
+}
+.saved-card summary {
+  cursor: pointer;
+}
+.saved-card details p {
+  white-space: pre-wrap;
+  margin-top: 8px;
+}
+.saved-preview {
+  white-space: pre-wrap;
+  font:
+    1rem/1.6 Consolas,
+    monospace;
+  background: var(--surface-2);
+  border-radius: 8px;
+  padding: 12px;
+  max-height: 9em;
+  overflow: auto;
+}
+.shelf label,
+.save-strip label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  font-weight: 600;
+}
+.shelf :is(input, select),
+.save-strip input {
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px;
+  max-width: 100%;
+  min-width: 0;
+}
+.shelf > .saved-actions input {
+  flex: 1 1 240px;
+}
+.saved-card .saved-actions {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.saved-preview:has(.formula) {
+  max-height: none;
+  font-family: inherit;
+}
+.saved-preview .formula {
+  margin: 0;
+}
+.shelf > .saved-actions select {
+  width: auto;
+}
+.shelf > .saved-actions input {
+  width: auto;
+}
