@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.build/
+release/
+coverage/
+*.tsbuildinfo
+*.log
+.env*
+*.exe
+*.pfx
+*.pem
+*.key
+*.zip
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
